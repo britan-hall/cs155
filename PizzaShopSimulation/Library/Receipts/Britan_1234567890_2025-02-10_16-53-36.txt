@@ -1,0 +1,5 @@
+Customer Name: Britan
+Customer Number: 1234567890
+Customer Size: medium
+Customer Toppings: Pepperoni, Mushroom, Sausage, 
+Total: 18.32

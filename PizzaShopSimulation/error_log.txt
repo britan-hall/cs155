@@ -1,0 +1,94 @@
+Unexpected inst="Failed to start: name 'tart_menu' is not defined", type(inst)=<class 'str'> on 2025-02-05 17:37:52.465681
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-05 17:51:47.379338
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-05 17:52:48.807354
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-05 17:54:08.496427
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-05 17:55:42.459632
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-05 17:56:31.503231
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-05 17:59:02.913092
+
+Unexpected inst="Failed to start program: 'NoneType' object is not iterable", type(inst)=<class 'str'> on 2025-02-05 18:00:19.769463
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-05 18:01:57.879956
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-05 18:03:31.020886
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-05 18:05:15.679463
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-05 18:06:18.092912
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-06 10:03:00.934013
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:03:56.415500
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:04:14.405245
+
+Unexpected inst="Failed to start program: add_to() missing 1 required positional argument: 'money'", type(inst)=<class 'str'> on 2025-02-06 10:04:56.397917
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:05:06.349508
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-06 10:06:29.590768
+
+Unexpected inst="Failed to start program: 'Worksheet' object has no attribute 'save'", type(inst)=<class 'str'> on 2025-02-06 10:10:39.834017
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:11:55.759930
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:12:31.218552
+
+Unexpected inst="Failed to start program: 'Worksheet' object has no attribute 'save'", type(inst)=<class 'str'> on 2025-02-06 10:12:50.843380
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:13:06.717759
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:13:21.955456
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:13:32.234372
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-06 10:13:58.849001
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:14:08.120198
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:14:25.061600
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'Cell' and 'int'", type(inst)=<class 'str'> on 2025-02-06 10:15:57.415986
+
+Unexpected inst='Failed to start program: subtract_inv() takes 1 positional argument but 2 were given', type(inst)=<class 'str'> on 2025-02-06 10:17:01.245209
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -=: 'str' and 'int'", type(inst)=<class 'str'> on 2025-02-06 10:19:09.044459
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -: 'str' and 'int'", type(inst)=<class 'str'> on 2025-02-06 10:21:15.475910
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -: 'str' and 'int'", type(inst)=<class 'str'> on 2025-02-06 10:21:29.172590
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -: 'str' and 'int'", type(inst)=<class 'str'> on 2025-02-06 10:22:38.345673
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -: 'str' and 'int'", type(inst)=<class 'str'> on 2025-02-06 10:22:47.679048
+
+Unexpected inst="Failed to start program: unsupported operand type(s) for -: 'str' and 'int'", type(inst)=<class 'str'> on 2025-02-06 10:23:14.072610
+
+Unexpected inst='Failed to start program: can only concatenate str (not "float") to str', type(inst)=<class 'str'> on 2025-02-06 10:34:35.985147
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 10:36:55.492020
+
+Unexpected inst="Failed to start program: [Errno 22] Invalid argument: 'Receipts/Britan_4845096882_2025-02-06_10:50:02.txt'", type(inst)=<class 'str'> on 2025-02-06 10:50:02.483381
+
+Unexpected inst="Failed to start program: [Errno 22] Invalid argument: 'Receipts/Britan_4845096882_2025-02-06_10:50:46.txt'", type(inst)=<class 'str'> on 2025-02-06 10:50:46.616926
+
+Unexpected inst="Failed to start program: [Errno 2] No such file or directory: 'Receipts/Britan_4845096882_2025-02-06_10-51-52.txt'", type(inst)=<class 'str'> on 2025-02-06 10:51:52.324757
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 11:52:33.957860
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 11:54:55.368278
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 11:55:31.923557
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 11:56:26.574637
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 12:59:59.335056
+
+Unexpected inst="Failed to start program: [Errno 13] Permission denied: 'Pizza.xlsx'", type(inst)=<class 'str'> on 2025-02-06 13:00:35.749174
+

@@ -1,0 +1,5 @@
+Customer Name: Britan
+Customer Number: 4845096882
+Customer Size: small
+Customer Toppings: ['Pepperoni']
+Total: 12.03

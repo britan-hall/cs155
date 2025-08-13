@@ -1,0 +1,5 @@
+Customer Name: Britan
+Customer Number: 1234567890
+Customer Size: small
+Customer Toppings: Pepperoni, Black Olives, Extra Cheese, Pineapple, Jalapenos, 
+Total: 16.770000000000003

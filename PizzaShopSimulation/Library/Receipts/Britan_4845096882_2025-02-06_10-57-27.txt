@@ -1,0 +1,5 @@
+Customer Name: Britan
+Customer Number: 4845096882
+Customer Size: small
+Customer Toppings: Pepperoni, Mushroom, 
+Total: 13.27

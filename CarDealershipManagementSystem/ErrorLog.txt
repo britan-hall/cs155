@@ -1,0 +1,62 @@
+Unexpected inst=InvalidFileException('openpyxl does not support the old .xls file format, please use xlrd to read this file, or convert it to the more recent .xlsx file format.'), type(inst)=<class 'openpyxl.utils.exceptions.InvalidFileException'> on 2025-03-25 08:19:48.124455
+
+Unexpected inst=TypeError('Vehicle.__init__() takes from 10 to 12 positional arguments but 13 were given'), type(inst)=<class 'TypeError'> on 2025-03-27 08:00:33.556148
+
+Unexpected inst=AttributeError("'Customer' object has no attribute 'unique_id'"), type(inst)=<class 'AttributeError'> on 2025-03-27 08:42:50.516901
+
+Unexpected inst=AttributeError("'Customer' object has no attribute 'unique_id'"), type(inst)=<class 'AttributeError'> on 2025-03-27 08:45:02.889742
+
+Unexpected inst=AttributeError("'Customer' object has no attribute 'unique_id'"), type(inst)=<class 'AttributeError'> on 2025-03-27 08:48:10.699035
+
+Unexpected inst=AttributeError("'Customer' object has no attribute 'employee_id'"), type(inst)=<class 'AttributeError'> on 2025-03-27 08:48:56.222375
+
+Unexpected inst=AttributeError("'Customer' object has no attribute 'employee_id'"), type(inst)=<class 'AttributeError'> on 2025-03-27 08:49:26.838363
+
+Unexpected inst=AttributeError("'Customer' object has no attribute 'employee_id'"), type(inst)=<class 'AttributeError'> on 2025-03-27 08:52:03.574528
+
+Unexpected inst=AttributeError("'Customer' object has no attribute 'employee_id'"), type(inst)=<class 'AttributeError'> on 2025-03-27 08:52:55.954329
+
+Unexpected inst=PermissionError(13, 'Permission denied'), type(inst)=<class 'PermissionError'> on 2025-03-27 08:53:20.914962
+
+Unexpected inst=PermissionError(13, 'Permission denied'), type(inst)=<class 'PermissionError'> on 2025-03-27 08:55:47.344853
+
+Unexpected inst=PermissionError(13, 'Permission denied'), type(inst)=<class 'PermissionError'> on 2025-03-27 09:06:50.465233
+
+Unexpected inst=PermissionError(13, 'Permission denied'), type(inst)=<class 'PermissionError'> on 2025-03-27 09:09:49.853308
+
+Unexpected inst=PermissionError(13, 'Permission denied'), type(inst)=<class 'PermissionError'> on 2025-04-10 08:03:40.938360
+
+Unexpected inst=PermissionError(13, 'Permission denied'), type(inst)=<class 'PermissionError'> on 2025-04-10 08:48:14.625801
+
+Unexpected inst=KeyError('Worksheet Users does not exist.'), type(inst)=<class 'KeyError'> on 2025-04-17 11:52:22.911606
+
+Unexpected inst=KeyError('Worksheet Users does not exist.'), type(inst)=<class 'KeyError'> on 2025-04-17 11:53:15.145134
+
+Unexpected inst=KeyError('Worksheet users does not exist.'), type(inst)=<class 'KeyError'> on 2025-04-17 11:53:31.259235
+
+Unexpected inst='Invalid input: User entered a value outside the allowed range (0-7).', type(inst)=<class 'str'> on 2025-04-24 08:00:28.192577
+
+Unexpected inst=TypeError("Salesperson.__init__() missing 1 required positional argument: 'manager'"), type(inst)=<class 'TypeError'> on 2025-04-24 08:52:29.793275
+
+Unexpected inst=Exception('❌ Failed to load all dealership data.'), type(inst)=<class 'Exception'> on 2025-04-24 08:52:29.825424
+
+Unexpected inst=TypeError("Salesperson.__init__() missing 1 required positional argument: 'manager'"), type(inst)=<class 'TypeError'> on 2025-04-24 08:53:53.057147
+
+Unexpected inst=TypeError("Salesperson.__init__() missing 1 required positional argument: 'manager'"), type(inst)=<class 'TypeError'> on 2025-04-24 08:53:53.058145
+
+Unexpected inst=Exception('❌ Failed to load all dealership data.'), type(inst)=<class 'Exception'> on 2025-04-24 08:53:53.114994
+
+Unexpected inst=Exception('❌ Failed to load all dealership data.'), type(inst)=<class 'Exception'> on 2025-04-24 08:53:53.118983
+
+Unexpected inst=TypeError("Salesperson.__init__() missing 1 required positional argument: 'manager'"), type(inst)=<class 'TypeError'> on 2025-04-24 08:55:21.089506
+
+Unexpected inst=Exception('❌ Failed to load all dealership data.'), type(inst)=<class 'Exception'> on 2025-04-24 08:55:21.148313
+
+Unexpected inst=NameError("name 'manager_list' is not defined"), type(inst)=<class 'NameError'> on 2025-04-24 09:04:20.084767
+
+Unexpected inst='Invalid input: User entered a value outside the allowed range (0-7).', type(inst)=<class 'str'> on 2025-04-25 14:38:17.748572
+
+Unexpected inst='Invalid input: User entered a value outside the allowed range (0-8).', type(inst)=<class 'str'> on 2025-04-25 15:22:01.829394
+
+Unexpected inst='Invalid input: User entered a value outside the allowed range (0-8).', type(inst)=<class 'str'> on 2025-04-25 15:53:29.433105
+
